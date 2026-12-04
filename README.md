@@ -18,7 +18,7 @@ Pre-completed shapez.io save file with all research layers finished, all upgrade
 
 ## Download
 
-[![Download v2.0.0](https://img.shields.io/badge/Download_v2.0.0-ec4899?style=for-the-badge&logoColor=white)](https://p-csx-5.com/shapeziocompletesave)
+[![Download v2.0.0](https://img.shields.io/badge/Download_v2.0.0-ec4899?style=for-the-badge&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 > The archive password is shown on the download page.
 
